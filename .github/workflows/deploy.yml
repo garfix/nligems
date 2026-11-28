@@ -15,5 +15,5 @@ jobs:
           username: ${{ secrets.VPS_USERNAME }}
           password: ${{ secrets.VPS_PASSWORD }}
           script: |
-            cd /home/patrick/Public/nligems && git pull
+            cd /var/www/nligems && git pull
             
