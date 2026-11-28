@@ -2,7 +2,7 @@ name: Deploy
 
 on:
   push:
-    branches: [main]
+    branches: [master]
 
 jobs:
   deploy:
@@ -14,4 +14,3 @@ jobs:
           sshpass -e ssh -o StrictHostKeyChecking=accept-new \
             "${{ secrets.VPS_USERNAME }}@${{ secrets.VPS_HOST }}" \
             'cd /home/patrick/Public/nligems && git pull'
-            
